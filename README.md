@@ -26,8 +26,8 @@ As a passionate cybersecurity student, I love creating practical solutions and e
 ## Current Focus
 - **Security**: Learning about cybersecurity and ethical hacking practices
 - **Automation**: Building tools to automate repetitive tasks
-- **Data Science**: Exploring data analysis and visualization techniques
 - **Full-Stack Development**: Expanding skills in modern web frameworks
+- **Data Science**: Exploring data analysis and visualization techniques
 
 ---
 
