@@ -18,10 +18,6 @@ As a passionate cybersecurity student, I love creating practical solutions and e
   <a href="https://profile.hackthebox.com/profile/019dc90c-7f1d-7362-b0b0-b8795a703300"><img src="https://img.shields.io/badge/Hack%20The%20Box-profile-111927?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" alt="Hack The Box profile" /></a>
 </p>
 
-<p align="center">
-  <a href="https://tryhackme.com/p/wsparcie"><img src="https://tryhackme-badges.s3.amazonaws.com/wsparcie.png" alt="TryHackMe stats" /></a>
-</p>
-
 ---
 
 ## Skills & Technologies
